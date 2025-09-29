@@ -1,0 +1,31 @@
+.logo {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 10px;
+  justify-content: space-between; /* espace entre les divs */
+  background-color: pink;
+  padding: 1rem;
+  width: 600px;
+  height: 600px;
+  justify-content: space-between;
+  justify-content: center;
+  align-items: center;
+}
+
+.div-left {
+  background-color: red;
+  width: 250px;
+  height: 250px;
+  align-items: center;
+}
+
+.div-right {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  background-color: rgb(36, 213, 48);
+  justify-content: center;
+  align-items: center;
+  width: 250px;
+  height: 250px;
+}
